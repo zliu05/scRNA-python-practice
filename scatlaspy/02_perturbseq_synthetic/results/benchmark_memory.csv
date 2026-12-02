@@ -1,0 +1,7 @@
+n_cells,n_hvg,disk_mb,method,seconds,peak_rss_mb,status,n_cells_requested,counts_matrix_mb,returncode
+19971.0,2000.0,0.0,scanpy,18.3,1433.8,ok,20000,99.1,
+19971.0,2000.0,268.7,scatlas,16.9,1922.5,ok,20000,99.1,
+59970.0,2000.0,0.0,scanpy,43.7,3497.2,ok,60000,298.3,
+59970.0,2000.0,800.6,scatlas,34.2,3488.7,ok,60000,298.3,
+,,,scanpy,,,killed (out of memory),180000,893.8,-9.0
+179971.0,2000.0,2383.9,scatlas,89.4,5811.4,ok,180000,893.8,

@@ -1,0 +1,24 @@
+# scAtlasPy is NOT on PyPI under this name (the PyPI "scatlaspy" 0.0.1 is a placeholder); install from GitHub.
+# Verified against commit dda667c.
+scatlaspy @ git+https://github.com/scAtlasPy/scAtlasPy.git@dda667c3ca3811fd68b9c7b8b624252b94513951
+# scAtlasPy 0.x uses DuckDB 1.x APIs (fetch_record_batch / fetch_arrow_table); duckdb 2.x breaks batch reading.
+duckdb>=1.5.3,<2
+# torch is needed for the distilled UMAP / Louvain (PyTorch teacher-student models)
+torch>=2.2
+# `louvain` has no wheels for Python >= 3.13: use Python 3.11 or 3.12.
+# It also imports pkg_resources, which setuptools >= 81 removed.
+setuptools<81
+louvain>=0.8.2
+igraph
+umap-learn
+scanpy
+anndata
+h5py
+pyarrow
+scikit-learn
+numpy
+scipy
+pandas
+matplotlib
+tqdm
+pytest

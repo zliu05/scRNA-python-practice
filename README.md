@@ -9,7 +9,8 @@ scAtlasPy stores expression in a disk-resident DuckDB database and streams over 
 | example | status | description |
 |---|---|---|
 | [`01_pbmc3k_basic_exploration`](scatlaspy/01_pbmc3k_basic_exploration) | done | Official quick-start on PBMC3k, validated against scanpy |
-| 02 Perturb-seq (Norman 2019) | planned | streaming statistics, memory benchmark, SQL over perturbation metadata, per-perturbation effects vs control |
+| [`02_perturbseq_synthetic`](scatlaspy/02_perturbseq_synthetic) | done (simulated data) | SQL over perturbation metadata, per-perturbation effects vs control scored against planted truth, memory/time benchmark vs scanpy; found a cell-duplication bug in scAtlasPy's shuffled import |
+| Norman 2019 (real data) | blocked | needs `zenodo.org`, which was unreachable here; the same scripts apply once an h5ad is available |
 
 ## Conventions
 

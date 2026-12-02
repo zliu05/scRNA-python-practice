@@ -1,0 +1,26 @@
+{
+  "n_perturbations": 60,
+  "n_active": 50,
+  "knockdown_detection_rate": 1.0,
+  "median_auroc_planted_genes": 0.9980729964267484,
+  "median_recall_at_n_planted": 0.925,
+  "min_auroc_planted_genes": 0.9039050535987749,
+  "median_sign_agreement": 1.0,
+  "inactive_median_non_target_calls": 1.0,
+  "inactive_max_non_target_calls": 5,
+  "active_median_non_target_calls": 39.0,
+  "module_recovery_ari": 1.0,
+  "module_recovery_ari_logfc": 0.3977055449330784,
+  "cells_after_qc": 29972,
+  "n_control_cells": 6000,
+  "min_cells_per_perturbation": 159,
+  "n_thin_perturbations": 6,
+  "max_batch_fraction_overall": 0.33739837398373984,
+  "sql_knockdowns_detected": 60,
+  "n_recurrent_responders": 159,
+  "timings": {
+    "load_s": 3.33,
+    "qc_normalize_s": 2.04,
+    "de_all_perturbations_s": 1.1
+  }
+}
