@@ -1,0 +1,41 @@
+{
+  "cells_raw": 2638,
+  "genes_raw": 13714,
+  "cells_after_qc": 2638,
+  "genes_after_qc": 13656,
+  "n_hvg": 2000,
+  "seed": 0,
+  "n_clusters": 8,
+  "cluster_sizes": {
+    "0": 578,
+    "1": 569,
+    "2": 457,
+    "3": 343,
+    "4": 321,
+    "5": 198,
+    "6": 140,
+    "7": 32
+  },
+  "cluster_to_cell_type": {
+    "0": "CD4 T",
+    "1": "CD4 T",
+    "2": "CD14+ Monocytes",
+    "3": "B",
+    "4": "CD8 T",
+    "5": "FCGR3A+ Monocytes",
+    "6": "NK",
+    "7": "Dendritic"
+  },
+  "ari_clusters_vs_scanpy_labels": 0.6316750699738894,
+  "nmi_clusters_vs_scanpy_labels": 0.7852797479074265,
+  "timings_s_cumulative": {
+    "load": 1.42,
+    "qc": 3.38,
+    "normalize_hvg_scale": 5.44,
+    "pca": 7.49,
+    "umap": 12.32,
+    "distilled_louvain": 15.16,
+    "markers": 17.81,
+    "annotation": 18.73
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "n_cells": 2638,
+  "n_hvg_scatlas": 2000,
+  "n_hvg_scanpy": 2000,
+  "hvg_jaccard": 1.0,
+  "hvg_intersection": 2000,
+  "n_clusters_scatlas": 8,
+  "n_clusters_scanpy": 8,
+  "ari_scatlas_vs_scanpy": 0.8771,
+  "nmi_scatlas_vs_scanpy": 0.903,
+  "ari_scatlas_vs_reference_labels": 0.6317,
+  "ari_scanpy_vs_reference_labels": 0.6456,
+  "pca_subspace_similarity_20pcs": 0.9191
+}
